@@ -1,0 +1,31 @@
+# Trimology Supplement Guide
+
+> Independent, affiliate-funded supplement guide about Trimology, a dietary supplement for gut and metabolic wellness. Not the manufacturer or seller. Facts checked 7 December 2026.
+
+## Key facts
+- Capsule; 1 capsule daily; 30 capsules per bottle (30-day supply).
+- No allergen statement or Supplement Facts panel is published on the official website.
+- Sold online through the official website (trimology.solutions).
+- Refunds require an RMA by email and returning the product at the buyer's cost within 14 days of the RMA.
+- No clinical trial of the finished product was found; the vendor says its cited research covers individual ingredients.
+- The sales page says bottles need not be returned, but the official Return Policy requires returning the product.
+- Label lines (per serving): RS2 Resistant Starch (potato starch); Chicory Root (inulin); Clostridium butyricum; Akkermansia muciniphila; Bifidobacterium infantis
+- Prices per order page: 2 Bottles $79/bottle, total $158 (Shipping cost shown at checkout), 6 Bottles $49/bottle, total $294 (Shipping cost shown at checkout), 3 Bottles $59/bottle, total $177 (Shipping cost shown at checkout)
+- Seller guarantee: 180 days (seller terms apply)
+- Sold through the official website; ClickBank is the retailer
+
+## Main pages
+- [Home](https://trimology-supplement.vercel.app/): overview and product information
+- [Benefits](https://trimology-supplement.vercel.app/#benefits)
+- [How It Works](https://trimology-supplement.vercel.app/#how-it-works)
+- [Ingredients](https://trimology-supplement.vercel.app/#ingredients)
+- [Comparison](https://trimology-supplement.vercel.app/#comparison)
+- [Pricing](https://trimology-supplement.vercel.app/#pricing)
+- [FAQ](https://trimology-supplement.vercel.app/#faqs)
+- [Sources](https://trimology-supplement.vercel.app/#sources): educational resources
+- [Privacy Policy](https://trimology-supplement.vercel.app/privacy-policy/)
+- [Terms of Use](https://trimology-supplement.vercel.app/terms-of-use/)
+- [FDA Disclaimer](https://trimology-supplement.vercel.app/fda-disclaimer/)
+- [Affiliate Disclosure](https://trimology-supplement.vercel.app/affiliate-disclosure/)
+- [Shipping Policy](https://trimology-supplement.vercel.app/shipping-policy/)
+- [Refund Policy](https://trimology-supplement.vercel.app/refund-policy/)
